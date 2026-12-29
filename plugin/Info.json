@@ -1,0 +1,14 @@
+{
+  "name": "自定义播放顺序",
+  "identifier": "local.custom-order-playlist",
+  "version": "1.4.0",
+  "description": "按播放顺序文档递归查找音频并生成 IINA 播放列表；只索引所需文件，重复时报错，播放期间临时锁定恢复播放/循环等设置以保证顺序完整。",
+  "author": {
+    "name": "Local Utility"
+  },
+  "entry": "main.js",
+  "permissions": [
+    "show-alert",
+    "file-system"
+  ]
+}
